@@ -1,0 +1,1 @@
+_"Insanidade é continuar fazendo sempre a mesma coisa e esperar resultados diferentes"_ - Albert Einstein
