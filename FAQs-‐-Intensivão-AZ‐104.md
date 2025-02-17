@@ -2,7 +2,7 @@
 ***
 
 1. [Falha ao criar uma conta trial - "Unable to validate your phone number"](https://github.com/TFTEC/intensivao-az104/issues/1);
-2. link do issue 02;
+2. [Habilitei a licença Microsoft Entra ID P1 e P2 duas vezes. O que devo fazer?](https://github.com/TFTEC/intensivao-az104/issues/2);
 3. link do issue 03;
 4. ...
 5. ...
